@@ -1,0 +1,36 @@
+.contact-section{
+  text-align:center;
+  margin-top:40px;
+}
+
+.subtitle{
+  color:#666;
+  margin-bottom:30px;
+}
+
+.contact-container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.contact-card{
+  width:250px;
+  padding:20px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.contact-card span{
+  font-size:28px;
+}
+
+.contact-card a{
+  text-decoration:none;
+  color:#2563eb;
+}

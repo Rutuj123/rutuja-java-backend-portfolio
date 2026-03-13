@@ -1,0 +1,39 @@
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 90px;
+  background-color: #0f172a;
+  color: white;
+  width: 1200px;
+  margin-top: -10px;
+  margin-left: -10px;
+}
+
+/* Left side name/logo */
+.logo{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Right side horizontal menu */
+.menu{
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+}
+
+.menu li{
+  display: inline;
+}
+
+.menu a{
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.menu a:hover{
+  color: #38bdf8;
+}

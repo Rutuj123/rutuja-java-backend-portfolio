@@ -1,0 +1,66 @@
+/* Professional Summary Card */
+
+.summary-card{
+  max-width:950px;
+  margin:40px auto;
+  padding:30px;
+  border-radius:10px;
+  background:white;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.summary-card h2{
+  margin-bottom:15px;
+}
+
+.summary-card p{
+  line-height:1.7;
+  margin-bottom:12px;
+  color:#444;
+}
+
+
+/* Core Values Section */
+
+.values-section{
+  text-align:center;
+  margin-top:50px;
+}
+
+.subtitle{
+  color:#777;
+  margin-bottom:30px;
+}
+
+
+/* Cards */
+
+.values-container{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.value-card{
+  width:250px;
+  padding:20px;
+  background:#f8fafc;
+  border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+  transition:transform 0.2s;
+}
+
+.value-card:hover{
+  transform:translateY(-6px);
+}
+
+.value-card h3{
+  color:#2563eb;
+  margin-bottom:10px;
+}
+
+.value-card p{
+  font-size:14px;
+  color:#444;
+}
